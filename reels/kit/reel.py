@@ -148,6 +148,37 @@ class Art:
         s.rect(cx-w/2, cy-w*0.7, cx+w/2, cy+w*0.7, r=18, fill=(245, 236, 215)); s.text(cx, cy-w*0.55, title, 52, DARK)
         for k in range(rows):
             y = cy - w*0.35 + k*w*0.17; s.rect(cx-w*0.38, y, cx+w*0.1, y+14, r=5, fill=(170, 150, 120)); s.rect(cx+w*0.22, y, cx+w*0.38, y+14, r=5, fill=(200, 120, 70))
+    def manti(s, cx, cy, w, col=(246, 238, 220), edge=(214, 196, 165)):
+        h = w*0.62
+        s.ell(cx-w/2, cy-h*0.35, cx+w/2, cy+h*0.5, fill=edge)
+        s.ell(cx-w*0.47, cy-h*0.42, cx+w*0.47, cy+h*0.44, fill=col)
+        s.poly([(cx-w*0.16, cy-h*0.3), (cx, cy-h*0.62), (cx+w*0.16, cy-h*0.3)], fill=col)
+        for k in (-2, -1, 0, 1, 2):
+            s.line([(cx+k*w*0.07, cy-h*0.42), (cx+k*w*0.12, cy-h*0.05)], edge, max(2, int(w*0.025)))
+    def kaskan(s, cx, cy, w, tiers=3, col=(200, 205, 210), dark=(120, 125, 130)):
+        th = w*0.26
+        s.rect(cx-w*0.55, cy+th*0.2, cx+w*0.55, cy+th*1.3, r=14, fill=(70, 72, 76))
+        for k in range(tiers):
+            y = cy - k*th
+            s.rect(cx-w/2, y-th*0.8, cx+w/2, y, r=10, fill=col)
+            s.rect(cx-w/2, y-th*0.8, cx+w/2, y-th*0.68, fill=dark)
+            for j in range(6):
+                x = cx - w*0.38 + j*w*0.152; s.ell(x-w*0.025, y-th*0.45, x+w*0.025, y-th*0.3, fill=dark)
+        yt = cy - tiers*th
+        s.pie(cx-w*0.52, yt-th*0.5, cx+w*0.52, yt+th*0.5, 180, 360, fill=col)
+        s.ell(cx-w*0.06, yt-th*0.66, cx+w*0.06, yt-th*0.42, fill=dark)
+    def plate(s, cx, cy, w, col=(240, 240, 235), rim=(30, 90, 170)):
+        s.ell(cx-w/2, cy-w*0.2, cx+w/2, cy+w*0.2, fill=col)
+        s.ell(cx-w*0.42, cy-w*0.15, cx+w*0.42, cy+w*0.15, outline=rim, width=int(w*0.02))
+    def onion(s, cx, cy, r, col=(235, 225, 245)):
+        s.ell(cx-r, cy-r*0.6, cx+r, cy+r*0.6, outline=col, width=max(3, int(r*0.18)))
+    def route(s, pts, col, w=10):
+        for a, b in zip(pts, pts[1:]):
+            n = 8
+            for k in range(0, n, 2):
+                p0 = (a[0]+(b[0]-a[0])*k/n, a[1]+(b[1]-a[1])*k/n); p1 = (a[0]+(b[0]-a[0])*(k+1)/n, a[1]+(b[1]-a[1])*(k+1)/n)
+                s.line([p0, p1], col, w)
+        for x, y in pts: s.ell(x-22, y-22, x+22, y+22, fill=YEL)
     def bg_rect(s, x0, y0, x1, y1, col): s.rect(x0, y0, x1, y1, fill=col)
     def bg_text(s, x, y, txt, sz, col): s.text(x, y, txt, sz, col)
 
