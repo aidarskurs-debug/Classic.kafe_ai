@@ -13,6 +13,7 @@
 | 2026-12-06 | Манти — ЖОЙЛАНМАДИ: vidIQ'да Instagram уланиши узилган (connectionActive false, «Reconnect Instagram to publish»). Видео тайёр (31,1 с, овоз билан): https://assets.vidiq.com/compositions/d3c9b5f8-cc5f-4bdd-96ec-b9b829e247a2/ukczqs9oxkskkve6e0hv8rqk.mp4 ; draft postId a9000646-5bb3-4c4b-ada7-5b23523ea5ae (publish чақирилмади). Шу текширувда 2026-12-05 чой пости ҳам FAILED чиқди (reconnectRequired, publicationId 0d62431b-3ede-4c5d-a215-8726b008bb93). | — | 504 | 8 |
 | 2026-12-07 | Бешбармоқ — ЖОЙЛАНМАДИ: vidIQ'да Instagram уланиши ҳали узилган (connectionActive false, canPublish false); vidIQ баланси 1 кредит (compose/изоҳ ўқиш учун етмайди, 2026-12-28 да тикланади). Видео ясалмади — жойлаб бўлмайди, 2026-12-06 манти видеоси ҳам кутиб турибди. ElevenLabs: 52 000 дан ортиқ белги қолган. | — | 0 | 0 |
 | 2026-12-08 | Бешбармоқ — ЖОЙЛАНМАДИ (2-кун): vidIQ'да Instagram уланиши ҳали узилган (connectionActive false, canPublish false); vidIQ баланси 1 кредит (2026-12-28 да тикланади). Видео ясалмади, ElevenLabs кредити сарфланмади. 2026-12-06 манти видеоси (draft a9000646-…) ҳам кутиб турибди. | — | 0 | 0 |
+| 2026-12-09 | Бешбармоқ — ЖОЙЛАНМАДИ (3-кун): vidIQ'да Instagram уланиши ҳали узилган (connectionActive false, canPublish false); vidIQ баланси 1 кредит (2026-12-28 да тикланади). Видео ясалмади, ElevenLabs кредити сарфланмади. 2026-12-06 манти видеоси (draft a9000646-…) ҳам кутиб турибди. | — | 0 | 0 |
 
 
 Лидлар 2026-11-30: «палов» изоҳига (17965600214998754, DgVGvJFsmNP) нархлар ва телефон билан жавоб берилди (Windsor.ai, reply 17929719981199864). Бошқа изоҳлар — фақат эмоджи, калит сўзсиз.
@@ -32,3 +33,5 @@
 Лидлар 2026-12-07: изоҳлар ЎҚИЛМАДИ — Windsor.ai Instagram аккаунти (classic_kafe_) ҳали inactive («sign_in_again»); vidIQ изоҳ ўқиш 5 кредит, баланс 1. Жавоб 0 та.
 
 Лидлар 2026-12-08: изоҳлар ЎҚИЛМАДИ — Windsor.ai Instagram аккаунти (classic_kafe_) ҳали inactive («sign_in_again»); vidIQ изоҳ ўқиш 5 кредит, баланс 1. Жавоб 0 та.
+
+Лидлар 2026-12-09: изоҳлар ЎҚИЛМАДИ — Windsor.ai Instagram аккаунти (classic_kafe_) ҳали inactive («sign_in_again»); vidIQ изоҳ ўқиш 5 кредит, баланс 1. Жавоб 0 та.
